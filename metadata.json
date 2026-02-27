@@ -1,0 +1,5 @@
+{
+  "name": "Tic-Tac-Toe Online",
+  "description": "A real-time multiplayer Tic-Tac-Toe game with matchmaking.",
+  "requestFramePermissions": []
+}
